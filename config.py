@@ -1,0 +1,2 @@
+# config.py
+API_KEY = "7872703e14c6868794d06d0a5f7f1d64"
